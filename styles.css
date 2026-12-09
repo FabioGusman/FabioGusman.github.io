@@ -1206,6 +1206,24 @@ html[data-theme="light"] .monogram-ring {
   flex-wrap: wrap;
 }
 
+.detail-github-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px dashed var(--border-strong);
+  background: var(--bg-soft);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.detail-github-hint svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .skills-grid,

@@ -156,8 +156,8 @@ function renderProjects() {
       const extraTag = tags.length > 5 ? `<span class="tag">+${tags.length - 5}</span>` : '';
 
       const githubBtn = p.githubUrl
-        ? `<a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">${GITHUB_ICON}<span>GitHub</span></a>`
-        : '';
+        ? `<a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">${GITHUB_ICON}<span>GitHub</span></a>`
+        : `<button type="button" class="btn btn-ghost btn-sm" data-open-detail="${escapeHtml(p.id)}" title="Tambahkan link GitHub di data.js">${GITHUB_ICON}<span>GitHub</span></button>`;
       const demoBtn = p.demoUrl
         ? `<a href="${escapeHtml(p.demoUrl)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Demo</a>`
         : '';
@@ -323,6 +323,8 @@ function openDetailModal(projectId, photoIndex = 0) {
   const links = [];
   if (project.githubUrl) {
     links.push(`<a href="${escapeHtml(project.githubUrl)}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">${GITHUB_ICON}<span>Lihat di GitHub</span></a>`);
+  } else {
+    links.push(`<span class="detail-github-hint">${GITHUB_ICON}<span>Link GitHub belum diisi — isi <code>githubUrl</code> di <code>data.js</code></span></span>`);
   }
   if (project.demoUrl) {
     links.push(`<a href="${escapeHtml(project.demoUrl)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Lihat Live Demo</a>`);
