@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fabio Gusman — Portofolio Web, UI/UX & AI</title>
-  <meta name="description" content="Portofolio resmi Fabio Gusman — Mahasiswa Information Systems Universitas Cakrawala. Web Development, UI/UX Design, Database Management, Mobile Flutter & AI/RAG." />
+  <title>Fabio Gusman — Portofolio</title>
+  <meta name="description" content="Portofolio Fabio Gusman — Mahasiswa Information Systems Universitas Cakrawala. Web Development, UI/UX Design, Database Management, Mobile & AI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -19,24 +19,20 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#hero" class="brand" aria-label="Beranda Fabio Gusman">
-        <span class="brand-mark">FG</span>
-        <span class="brand-text">Fabio<span class="accent">.</span></span>
+        <span class="brand-mark" id="brandInitials">FG</span>
+        <span class="brand-text">Fabio Gusman</span>
       </a>
 
       <nav class="nav-links" id="navLinks">
         <a href="#tentang">Tentang</a>
         <a href="#keahlian">Keahlian</a>
         <a href="#proyek">Proyek</a>
-        <a href="#galeri">Galeri Foto</a>
+        <a href="#galeri">Galeri</a>
         <a href="#pendidikan">Pendidikan</a>
         <a href="#kontak">Kontak</a>
       </nav>
 
       <div class="nav-actions">
-        <span id="storageBadge" class="storage-badge" title="Status penyimpanan proyek & foto">
-          <span class="dot"></span>
-          <span id="storageBadgeText">Memeriksa...</span>
-        </span>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Ganti tema gelap atau terang" title="Ganti Tema">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="4"></circle>
@@ -46,12 +42,13 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
-        <button id="openUploadBtnNav" class="btn btn-primary btn-sm" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M12 5v14M5 12h14"></path>
+        <a id="navCvBtn" href="assets/Fabio-Gusman-CV.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
           </svg>
-          <span>Upload Proyek</span>
-        </button>
+          <span>Unduh CV</span>
+        </a>
         <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Menu Navigasi">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M4 6h16M4 12h16M4 18h16"></path>
@@ -62,111 +59,85 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section id="hero" class="hero section">
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="pill-badge">
             <span class="pulse-dot"></span>
-            <span>Information Systems • Universitas Cakrawala • Bekasi, Indonesia</span>
+            <span id="heroBadge">Information Systems • Universitas Cakrawala</span>
           </div>
 
           <h1 class="hero-title">
-            Halo, saya <span class="gradient-text">Fabio Gusman</span>
+            Halo, saya <span class="gradient-text" id="heroName">Fabio Gusman</span>
           </h1>
-          <p class="hero-subtitle">
+          <p class="hero-subtitle" id="heroHeadline">
             Web Developer, UI/UX Designer &amp; AI/Mobile Builder
           </p>
-          <p class="hero-desc">
-            Mahasiswa aktif Program Studi Information Systems di Universitas Cakrawala dengan minat dan pengalaman dalam membangun aplikasi web (React, Node.js, Express, PHP), desain antarmuka (Figma), aplikasi mobile (Flutter), manajemen database (MySQL, PostgreSQL, Prisma ORM), serta sistem AI berbasis RAG.
-          </p>
+          <p class="hero-desc" id="heroSummary"></p>
 
           <div class="hero-cta">
-            <button id="openUploadBtnHero" class="btn btn-primary" type="button">
+            <a href="#proyek" class="btn btn-primary">
+              <span>Lihat Proyek</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a id="heroCvBtn" href="assets/Fabio-Gusman-CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="17 8 12 3 7 8"></polyline>
-                <line x1="12" y1="3" x2="12" y2="15"></line>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span>Upload Hasil Proyek &amp; Foto</span>
-            </button>
-            <a href="assets/Fabio-Gusman-CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="12" y1="18" x2="12" y2="12"></line>
-                <polyline points="9 15 12 18 15 15"></polyline>
-              </svg>
-              <span>Lihat / Unduh CV (PDF)</span>
+              <span>Lihat CV (PDF)</span>
             </a>
-            <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+            <a id="heroGithubBtn" href="#" target="_blank" rel="noopener" class="btn btn-ghost hidden">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
           </div>
 
           <div class="hero-stats">
             <div class="stat-item">
-              <span class="stat-value">3.63<small>/4.00</small></span>
+              <span class="stat-value" id="statGpa">3.63<small>/4.00</small></span>
               <span class="stat-label">IPK Universitas Cakrawala</span>
             </div>
             <div class="stat-item">
-              <span class="stat-value" id="statProjectCount">4</span>
-              <span class="stat-label">Proyek Tersimpan</span>
+              <span class="stat-value" id="statProjects">4</span>
+              <span class="stat-label">Proyek Unggulan</span>
             </div>
             <div class="stat-item">
-              <span class="stat-value" id="statPhotoCount">0</span>
-              <span class="stat-label">Foto Dokumentasi</span>
+              <span class="stat-value" id="statSkills">4</span>
+              <span class="stat-label">Bidang Keahlian</span>
             </div>
           </div>
         </div>
 
-        <div class="hero-profile-card">
-          <div class="profile-photo-wrap" id="profilePhotoWrap">
+        <aside class="profile-card">
+          <div class="profile-media">
             <img id="profilePhotoImg" class="profile-photo hidden" alt="Foto Profil Fabio Gusman" />
-            <div id="profilePhotoFallback" class="profile-fallback">
-              <span class="fallback-initials">FG</span>
-              <span class="fallback-hint">Klik untuk pasang foto profil</span>
+            <div id="profileFallback" class="profile-fallback">
+              <div class="monogram-ring">
+                <span id="profileInitials">FG</span>
+              </div>
+              <span class="monogram-caption" id="profileLocationTag">Bekasi, Indonesia</span>
             </div>
-            <label for="profilePhotoInput" class="profile-upload-overlay" title="Upload / Ganti Foto Profil">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                <circle cx="12" cy="13" r="4"></circle>
-              </svg>
-              <span>Ganti Foto</span>
-            </label>
-            <input id="profilePhotoInput" type="file" accept="image/*" hidden />
           </div>
 
-          <div class="profile-card-info">
-            <div class="profile-card-header">
-              <div>
-                <h2>Fabio Gusman</h2>
-                <p>Information Systems Student</p>
-              </div>
-              <button id="removeProfilePhotoBtn" class="text-btn hidden" type="button" title="Hapus foto profil">Reset</button>
-            </div>
-            <ul class="profile-meta-list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Bekasi, Indonesia</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                <a href="mailto:gusman765.765@gmail.com">gusman765.765@gmail.com</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <a href="tel:+6289509689143">089509689143</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                <a href="https://www.linkedin.com/in/fabiofirdaus" target="_blank" rel="noopener">linkedin.com/in/fabiofirdaus</a>
-              </li>
-            </ul>
+          <div class="profile-info">
+            <h2 id="profileCardName">Fabio Gusman</h2>
+            <p class="profile-major" id="profileMajor">Information Systems • Universitas Cakrawala</p>
+
+            <ul class="profile-meta-list" id="profileMetaList"></ul>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <!-- Tentang Saya -->
+    <!-- Tentang -->
     <section id="tentang" class="section">
       <div class="container">
         <div class="section-header">
@@ -174,12 +145,8 @@
           <h2>Tentang Saya</h2>
         </div>
         <div class="about-card">
-          <p class="about-lead">
-            Mahasiswa aktif Program Studi <strong>Information Systems</strong> di <strong>Universitas Cakrawala</strong> yang memiliki minat dan kemampuan di bidang <strong>Web Development</strong>, <strong>UI/UX Design</strong>, dan <strong>Database Management</strong>.
-          </p>
-          <p>
-            Memiliki pengalaman dalam mengembangkan aplikasi berbasis web menggunakan HTML, CSS, React, Node.js, dan Express, serta mengelola database menggunakan MySQL dan Prisma ORM. Selain itu, memiliki kemampuan dalam merancang antarmuka aplikasi menggunakan Figma, membangun aplikasi mobile menggunakan Flutter, serta mengembangkan sistem AI berbasis RAG dan Semantic Search. Memiliki kemauan belajar yang tinggi, teliti, adaptif terhadap teknologi baru, serta mampu bekerja secara mandiri maupun dalam tim.
-          </p>
+          <p class="about-lead" id="aboutLead"></p>
+          <p class="about-body" id="aboutBody"></p>
         </div>
       </div>
     </section>
@@ -190,104 +157,27 @@
         <div class="section-header">
           <span class="section-tag">02 / Tech Stack</span>
           <h2>Keahlian &amp; Teknologi</h2>
-          <p class="section-sub">Kumpulan teknologi yang saya gunakan untuk merancang, membangun, dan menguji aplikasi.</p>
+          <p class="section-sub">Kumpulan teknologi dan perangkat yang saya gunakan dalam pengembangan aplikasi.</p>
         </div>
-
-        <div class="skills-grid">
-          <article class="skill-card">
-            <div class="skill-icon">🌐</div>
-            <h3>Web &amp; Backend Development</h3>
-            <p>Membangun frontend responsif hingga REST API backend yang terstruktur.</p>
-            <div class="tag-list">
-              <span class="tag">HTML &amp; CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">React</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">Express.js</span>
-              <span class="tag">PHP</span>
-              <span class="tag">Python &amp; Flask</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">📱</div>
-            <h3>Mobile &amp; UI/UX Design</h3>
-            <p>Merancang alur pengguna, wireframe, prototipe high-fidelity, dan aplikasi mobile.</p>
-            <div class="tag-list">
-              <span class="tag">Flutter</span>
-              <span class="tag">Dart</span>
-              <span class="tag">Figma</span>
-              <span class="tag">Wireframing</span>
-              <span class="tag">Prototyping</span>
-              <span class="tag">User Flow</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">🗄️</div>
-            <h3>Database &amp; Engineering Tools</h3>
-            <p>Perancangan ERD, pengelolaan skema relasional, version control, dan pengujian API.</p>
-            <div class="tag-list">
-              <span class="tag">MySQL</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">SQLite</span>
-              <span class="tag">Prisma ORM</span>
-              <span class="tag">Git &amp; GitHub</span>
-              <span class="tag">Postman</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">✨</div>
-            <h3>AI &amp; Data Processing</h3>
-            <p>Implementasi Retrieval-Augmented Generation, pencarian semantik, dan guardrails LLM.</p>
-            <div class="tag-list">
-              <span class="tag">RAG</span>
-              <span class="tag">Semantic Search</span>
-              <span class="tag">Sentence Transformers</span>
-              <span class="tag">Vector Similarity Search</span>
-              <span class="tag">Anthropic Claude API</span>
-              <span class="tag">Pandas &amp; NumPy</span>
-            </div>
-          </article>
-        </div>
+        <div id="skillsGrid" class="skills-grid"></div>
       </div>
     </section>
 
-    <!-- Proyek & Upload Section -->
+    <!-- Proyek -->
     <section id="proyek" class="section">
       <div class="container">
         <div class="section-header row-between">
           <div>
-            <span class="section-tag">03 / Portofolio Proyek</span>
-            <h2>Pengalaman &amp; Hasil Proyek</h2>
-            <p class="section-sub">Jelajahi proyek dari CV saya atau upload proyek baru beserta foto dokumentasinya.</p>
+            <span class="section-tag">03 / Karya &amp; Pengalaman</span>
+            <h2>Proyek Pilihan</h2>
+            <p class="section-sub">Daftar proyek pengembangan web, mobile, UI/UX design, dan AI beserta tautan repository GitHub.</p>
           </div>
-          <div class="header-actions">
-            <button id="openUploadBtnSection" class="btn btn-primary" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12h14"></path>
-              </svg>
-              <span>Tambah / Upload Proyek</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="toolbar">
           <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filter kategori proyek">
             <button class="filter-pill active" data-category="Semua" type="button">Semua</button>
-            <button class="filter-pill" data-category="Web Development" type="button">Web Development</button>
-            <button class="filter-pill" data-category="Mobile App" type="button">Mobile App</button>
-            <button class="filter-pill" data-category="UI/UX Design" type="button">UI/UX Design</button>
+            <button class="filter-pill" data-category="Web Development" type="button">Web</button>
+            <button class="filter-pill" data-category="Mobile App" type="button">Mobile</button>
+            <button class="filter-pill" data-category="UI/UX Design" type="button">UI/UX</button>
             <button class="filter-pill" data-category="AI & Data" type="button">AI &amp; Data</button>
-          </div>
-
-          <div class="search-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input id="projectSearch" type="search" placeholder="Cari proyek atau teknologi (misal: Flutter, RAG, Figma)..." />
           </div>
         </div>
 
@@ -298,25 +188,12 @@
     <!-- Galeri Foto Proyek -->
     <section id="galeri" class="section">
       <div class="container">
-        <div class="section-header row-between">
-          <div>
-            <span class="section-tag">04 / Galeri Visual</span>
-            <h2>Galeri Foto Hasil Proyek</h2>
-            <p class="section-sub">Semua foto screenshot, mockup UI/UX, dan dokumentasi aplikasi yang sudah diupload tampil di sini.</p>
-          </div>
-          <div class="header-actions">
-            <button id="quickPhotoUploadBtn" class="btn btn-secondary" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                <polyline points="21 15 16 10 5 21"></polyline>
-              </svg>
-              <span>Upload Foto Proyek</span>
-            </button>
-          </div>
+        <div class="section-header">
+          <span class="section-tag">04 / Dokumentasi Visual</span>
+          <h2>Galeri Foto Proyek</h2>
+          <p class="section-sub">Tampilan screenshot aplikasi, desain antarmuka, dan hasil proyek.</p>
         </div>
-
-        <div id="galleryContainer" class="gallery-grid"></div>
+        <div id="galleryGrid" class="gallery-grid"></div>
       </div>
     </section>
 
@@ -331,35 +208,12 @@
         <div class="edu-grid">
           <div class="timeline-group">
             <h3 class="group-heading">Jenjang Pendidikan</h3>
-            <div class="timeline">
-              <article class="timeline-card">
-                <div class="timeline-dot"></div>
-                <span class="timeline-date">Sep 2024 – Sekarang</span>
-                <h4>Universitas Cakrawala</h4>
-                <p class="timeline-role">Program Studi Information Systems</p>
-                <p class="timeline-note">IPK: <strong>3.63 / 4.00</strong></p>
-              </article>
-
-              <article class="timeline-card">
-                <div class="timeline-dot"></div>
-                <span class="timeline-date">Jun 2021 – Jul 2024</span>
-                <h4>MAN 14</h4>
-                <p class="timeline-role">Pendidikan Menengah Atas</p>
-              </article>
-            </div>
+            <div id="educationTimeline" class="timeline"></div>
           </div>
 
           <div class="timeline-group">
             <h3 class="group-heading">Pengalaman Organisasi</h3>
-            <div class="timeline">
-              <article class="timeline-card">
-                <div class="timeline-dot"></div>
-                <span class="timeline-date">Jun 2023 – Sekarang</span>
-                <h4>Karang Taruna</h4>
-                <p class="timeline-role">Anggota Aktif</p>
-                <p class="timeline-note">Berkontribusi dalam kegiatan sosial, koordinasi tim, dan program kepemudaan di lingkungan masyarakat.</p>
-              </article>
-            </div>
+            <div id="organizationTimeline" class="timeline"></div>
           </div>
         </div>
       </div>
@@ -372,22 +226,9 @@
           <div class="contact-info">
             <span class="section-tag">06 / Mari Terhubung</span>
             <h2>Tertarik Berkolaborasi?</h2>
-            <p>Terbuka untuk peluang magang, proyek freelance Web/Mobile/UI-UX, dan kolaborasi pengembangan produk digital.</p>
+            <p>Terbuka untuk kesempatan magang, pengembangan proyek Web, Mobile, UI/UX Design, dan kolaborasi teknologi.</p>
           </div>
-          <div class="contact-cards">
-            <a href="mailto:gusman765.765@gmail.com" class="contact-card">
-              <span class="contact-label">Email</span>
-              <strong>gusman765.765@gmail.com</strong>
-            </a>
-            <a href="https://wa.me/6289509689143" target="_blank" rel="noopener" class="contact-card">
-              <span class="contact-label">WhatsApp / Telepon</span>
-              <strong>089509689143</strong>
-            </a>
-            <a href="https://www.linkedin.com/in/fabiofirdaus" target="_blank" rel="noopener" class="contact-card">
-              <span class="contact-label">LinkedIn</span>
-              <strong>linkedin.com/in/fabiofirdaus</strong>
-            </a>
-          </div>
+          <div id="contactCards" class="contact-cards"></div>
         </div>
       </div>
     </section>
@@ -395,24 +236,21 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="footerYear"></span> Fabio Gusman — Bekasi, Indonesia.</p>
-      <div class="footer-tools">
-        <button id="exportBackupBtn" class="text-btn" type="button">Ekspor Data JSON</button>
-        <label for="importBackupInput" class="text-btn link-like">Impor Data JSON</label>
-        <input id="importBackupInput" type="file" accept="application/json" hidden />
-      </div>
+      <p>&copy; <span id="footerYear"></span> <span id="footerName">Fabio Gusman</span> — Bekasi, Indonesia.</p>
+      <div class="footer-links" id="footerLinks"></div>
     </div>
   </footer>
 
-  <!-- Modal Upload / Edit Proyek -->
-  <div id="projectModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
-    <div class="modal-card modal-lg">
+  <!-- Modal Detail Proyek & Lightbox Foto -->
+  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
       <div class="modal-header">
         <div>
-          <h3 id="projectModalTitle">Upload Proyek Baru</h3>
-          <p class="modal-subtitle">Isi detail proyek dan unggah beberapa foto sekaligus (PNG, JPG, WEBP).</p>
+          <span id="detailCategory" class="detail-badge"></span>
+          <h3 id="detailModalTitle"></h3>
+          <p id="detailMeta" class="modal-subtitle"></p>
         </div>
-        <button id="closeProjectModalBtn" class="icon-btn" type="button" aria-label="Tutup modal">
+        <button id="closeDetailModalBtn" class="icon-btn" type="button" aria-label="Tutup modal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -420,115 +258,14 @@
         </button>
       </div>
 
-      <form id="projectForm" class="modal-body">
-        <input type="hidden" id="editProjectId" />
-
-        <div class="form-grid">
-          <div class="form-group span-2">
-            <label for="projectTitle">Judul Proyek <span class="req">*</span></label>
-            <input id="projectTitle" type="text" required placeholder="Contoh: Sistem Kasir Berbasis Web & QRIS" />
-          </div>
-
-          <div class="form-group">
-            <label for="projectCategory">Kategori</label>
-            <select id="projectCategory">
-              <option value="Web Development">Web Development</option>
-              <option value="Mobile App">Mobile App</option>
-              <option value="UI/UX Design">UI/UX Design</option>
-              <option value="AI & Data">AI &amp; Data</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="projectPeriod">Periode / Tahun</label>
-            <input id="projectPeriod" type="text" placeholder="Contoh: Des 2026" />
-          </div>
-
-          <div class="form-group span-2">
-            <label for="projectRole">Peran / Jenis Proyek</label>
-            <input id="projectRole" type="text" placeholder="Contoh: Proyek Mandiri • Full-Stack Developer" />
-          </div>
-
-          <div class="form-group span-2">
-            <label for="projectSummary">Deskripsi Singkat</label>
-            <textarea id="projectSummary" rows="3" placeholder="Jelaskan tujuan, fitur utama, dan dampak dari proyek ini..."></textarea>
-          </div>
-
-          <div class="form-group span-2">
-            <label for="projectHighlights">Poin Pencapaian / Fitur (1 baris = 1 poin, opsional)</label>
-            <textarea id="projectHighlights" rows="3" placeholder="Membangun REST API dengan Node.js dan Express&#10;Merancang skema database MySQL dengan Prisma ORM"></textarea>
-          </div>
-
-          <div class="form-group span-2">
-            <label for="projectTags">Teknologi yang Digunakan (pisahkan dengan koma)</label>
-            <input id="projectTags" type="text" placeholder="React, Node.js, Express, MySQL, Prisma, Figma" />
-          </div>
-
-          <div class="form-group">
-            <label for="projectDemoUrl">Link Demo / Website (opsional)</label>
-            <input id="projectDemoUrl" type="url" placeholder="https://contoh-proyek.com" />
-          </div>
-
-          <div class="form-group">
-            <label for="projectRepoUrl">Link GitHub / Figma (opsional)</label>
-            <input id="projectRepoUrl" type="url" placeholder="https://github.com/username/repo" />
-          </div>
-
-          <div class="form-group span-2">
-            <label>Upload Foto Hasil Proyek (Bisa Banyak Foto)</label>
-            <div id="dropzone" class="dropzone" tabindex="0">
-              <input id="projectPhotosInput" type="file" accept="image/*" multiple hidden />
-              <div class="dropzone-content">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="17 8 12 3 7 8"></polyline>
-                  <line x1="12" y1="3" x2="12" y2="15"></line>
-                </svg>
-                <p><strong>Klik untuk memilih foto</strong> atau seret &amp; lepas gambar ke sini</p>
-                <span>Mendukung PNG, JPG, WEBP, GIF • Foto pertama otomatis menjadi cover proyek</span>
-              </div>
-            </div>
-
-            <div id="photoPreviewGrid" class="photo-preview-grid"></div>
-          </div>
-        </div>
-
-        <div class="modal-footer">
-          <button id="cancelProjectModalBtn" class="btn btn-ghost" type="button">Batal</button>
-          <button id="submitProjectBtn" class="btn btn-primary" type="submit">Simpan Proyek</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- Modal Detail Proyek & Lightbox Foto -->
-  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
-    <div class="modal-card modal-xl">
-      <div class="modal-header">
-        <div>
-          <span id="detailCategory" class="detail-badge">Web Development</span>
-          <h3 id="detailModalTitle">Judul Proyek</h3>
-          <p id="detailMeta" class="modal-subtitle"></p>
-        </div>
-        <div class="modal-header-actions">
-          <button id="detailEditBtn" class="btn btn-secondary btn-sm" type="button">Edit / Tambah Foto</button>
-          <button id="detailDeleteBtn" class="btn btn-danger btn-sm" type="button">Hapus</button>
-          <button id="closeDetailModalBtn" class="icon-btn" type="button" aria-label="Tutup detail">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="18" y1="6" x2="6" y2="18"></line>
-              <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-          </button>
-        </div>
-      </div>
-
       <div class="modal-body detail-layout">
         <div class="detail-gallery">
-          <div class="lightbox-stage" id="lightboxStage">
+          <div class="lightbox-stage">
             <img id="lightboxMainImg" class="hidden" alt="Preview foto proyek" />
             <div id="lightboxEmpty" class="lightbox-empty">
-              <p>Belum ada foto dokumentasi untuk proyek ini.</p>
-              <button id="lightboxAddPhotoBtn" class="btn btn-primary btn-sm" type="button">+ Upload Foto Sekarang</button>
+              <div class="lightbox-empty-badge" id="lightboxEmptyCategory"></div>
+              <h4 id="lightboxEmptyTitle"></h4>
+              <p>Screenshot atau foto proyek dapat ditambahkan melalui folder <code>assets/projects/</code> dan file <code>data.js</code>.</p>
             </div>
             <button id="lightboxPrevBtn" class="lightbox-nav prev hidden" type="button" aria-label="Foto sebelumnya">&#10094;</button>
             <button id="lightboxNextBtn" class="lightbox-nav next hidden" type="button" aria-label="Foto berikutnya">&#10095;</button>
@@ -555,9 +292,7 @@
     </div>
   </div>
 
-  <!-- Toast Notification -->
-  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-
+  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -1,23 +1,24 @@
 # Portofolio Fabio Gusman
 
-Website portofolio pribadi **Fabio Gusman** (Information Systems — Universitas Cakrawala) dengan fitur upload proyek dan galeri foto dokumentasi.
+Website portofolio statis untuk **Fabio Gusman** (Information Systems — Universitas Cakrawala).
 
-## Menjalankan Secara Lokal (Untuk Upload Proyek & Foto)
+## Cara Mengubah Deskripsi, Foto, atau Link GitHub
+Kamu **tidak perlu mengubah `index.html` atau `styles.css`**. Cukup edit file **`data.js`**:
 
-1. Jalankan `start-portfolio.bat` atau jalankan di terminal:
-   ```bash
-   node server.js
-   ```
-2. Buka `http://localhost:3000` di browser.
-3. Upload foto profil, proyek baru, atau tambahkan foto ke proyek yang sudah ada. Semua file otomatis tersimpan ke folder `uploads/`, `data/projects.json`, dan `data/profile.json`.
+1. **Menambah Foto Hasil Proyek:**
+   - Simpan file gambar (PNG/JPG/WEBP) ke folder `assets/projects/`.
+   - Tambahkan ke daftar `photos` pada proyek terkait di `data.js`:
+     ```js
+     photos: [
+       { src: 'assets/projects/tampilan-utama.png', caption: 'Halaman Utama' }
+     ]
+     ```
+2. **Menambah Link GitHub Proyek & Profil:**
+   - Isi `github: 'https://github.com/username'` pada bagian `profile` di `data.js`.
+   - Isi `githubUrl: 'https://github.com/username/nama-repo'` pada tiap proyek di `data.js`.
+3. **Mengganti Foto Profil:**
+   - Simpan foto ke folder `assets/` lalu isi `photo: 'assets/nama-foto.jpg'` pada bagian `profile` di `data.js`.
 
-## Publikasi ke GitHub Pages (`github.io`)
-
-1. Buat repository baru di GitHub bernama `<username>.github.io` (Public).
-2. Hubungkan remote & push dari folder `portfolio`:
-   ```bash
-   git remote add origin https://github.com/<username>/<username>.github.io.git
-   git push -u origin main
-   ```
-3. Buka **Settings → Pages** di GitHub, pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. Setiap kali menambah proyek/foto baru di `http://localhost:3000`, jalankan `git add . && git commit -m "Update portofolio" && git push`.
+## Cara Membuka
+- Buka `index.html` langsung di browser, atau jalankan `start-portfolio.bat` (`http://localhost:3000`).
+- Untuk publikasi gratis, upload seluruh isi folder `portfolio/` ke repository `<username>.github.io` di GitHub dan aktifkan GitHub Pages.
