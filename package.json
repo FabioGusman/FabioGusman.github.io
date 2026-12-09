@@ -1,0 +1,11 @@
+{
+  "name": "fabio-gusman-portfolio",
+  "version": "1.0.0",
+  "description": "Website Portofolio Fabio Gusman dengan fitur upload proyek dan galeri foto",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Fabio Gusman",
+  "license": "MIT"
+}
